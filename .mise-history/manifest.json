@@ -34,5 +34,7 @@
   ],
   "exclude": [],
   "recipients": [],
-  "permissions": {}
+  "permissions": {
+    "home/.ssh": 448
+  }
 }
