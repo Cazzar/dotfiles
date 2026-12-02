@@ -55,3 +55,5 @@ export PATH="$PATH:/Users/cayde/.lmstudio/bin"
 
 # opencode
 export PATH=/Users/cayde/.opencode/bin:$PATH
+
+. "$HOME/.config/laravel-cli/env.sh"
