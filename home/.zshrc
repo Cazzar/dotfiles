@@ -56,4 +56,7 @@ export PATH="$PATH:/Users/cayde/.lmstudio/bin"
 # opencode
 export PATH=/Users/cayde/.opencode/bin:$PATH
 
+#android
+export ANDROID_HOME=/opt/homebrew/share/android-commandlinetools
+
 . "$HOME/.config/laravel-cli/env.sh"
